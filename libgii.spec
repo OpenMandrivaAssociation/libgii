@@ -13,6 +13,11 @@ Group:		System/Libraries
 Url:		https://www.ggi-project.org/
 Source0:	http://www.ggi-project.org/ftp/ggi/v2.1/%{name}-%{version}.src.tar.bz2
 Patch0:		libgii-1.0.2-wformat.patch
+BuildRequires:	autoconf
+BuildRequires:	automake
+BuildRequires:	libtool-base
+BuildRequires:	slibtool
+BuildRequires:	make
 BuildRequires:	chrpath
 BuildRequires:	pkgconfig(x11)
 BuildRequires:	pkgconfig(xxf86dga)
