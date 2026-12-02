@@ -7,10 +7,10 @@
 Summary:	A flexible library for input handling
 Name:		libgii
 Version:	1.0.2
-Release:	35
+Release:	36
 License:	MIT
 Group:		System/Libraries
-Url:		https://www.ggi-project.org/
+Url:		https://ibiblio.org/ggicore/packages/libgii.html
 Source0:	http://www.ggi-project.org/ftp/ggi/v2.1/%{name}-%{version}.src.tar.bz2
 Patch0:		libgii-1.0.2-wformat.patch
 BuildRequires:	autoconf
